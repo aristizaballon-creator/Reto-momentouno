@@ -8,16 +8,18 @@ function validarCredenciales() {
         const contraseñaIngresada = prompt('Ingrese su contraseña:');
         
         if (usuarioIngresado === UsuarioPrincipal && contraseñaIngresada === ContraseñaPrincipal) {
+            console.log('¡Bienvenido, ' + UsuarioPrincipal + '!');
             alert('¡Bienvenido, ' + UsuarioPrincipal + '!');
             return;
         } else {
             intentos++;
+            console.log('Credenciales incorrectas. Intento ' + intentos + ' de 3.');
             alert('Credenciales incorrectas. Intento ' + intentos + ' de 3.');
         }
     }
+    console.log('Ha excedido el número máximo de intentos.');
     alert('Ha excedido el número máximo de intentos.');
     if (intentos === 3) {
-    console.log("Usuario bloqueado");
-}
-
+        console.log("Usuario bloqueado");
+    }
 }
